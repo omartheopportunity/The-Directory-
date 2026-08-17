@@ -1,0 +1,20 @@
+{
+  "name": "the-directory",
+  "version": "1.0.0",
+  "description": "The Directory - A static landing page with Vercel Web Analytics",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build required'",
+    "lint": "echo 'No linter configured for static HTML'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.3.1"
+  },
+  "keywords": [
+    "static",
+    "landing-page"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Start Here | The Mansion of Success</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#15130F;
+    --cream:#F2EEE3;
+    --cream-dim:#C9C2AE;
+    --tan:#C9A468;
+    --tan-deep:#8F7238;
+    --hairline:rgba(242,238,227,0.14);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--cream);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:600px;margin:0 auto;padding:0 24px 80px;}
+
+  header.hero{padding:68px 0 44px;text-align:center;}
+  .eyebrow{
+    display:inline-block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--tan);border:1px solid var(--tan-deep);border-radius:999px;padding:6px 16px;margin-bottom:24px;
+  }
+  h1{
+    font-family:'Fraunces',serif;font-weight:500;font-size:clamp(30px,7vw,42px);
+    line-height:1.12;margin:0 0 16px;letter-spacing:-0.01em;
+  }
+  h1 em{font-style:italic;font-weight:400;color:var(--tan);}
+  .lede{font-size:15.5px;color:var(--cream-dim);max-width:40ch;margin:0 auto;}
+
+  .paths{display:flex;flex-direction:column;gap:18px;margin-top:8px;}
+
+  .path-card{
+    display:block;
+    text-decoration:none;
+    background:#1D1A14;
+    border:1px solid var(--hairline);
+    border-radius:8px;
+    padding:30px 26px;
+    transition:border-color .18s ease, transform .18s ease;
+  }
+  .path-card:hover{border-color:var(--tan-deep);transform:translateY(-2px);}
+
+  .path-tag{
+    font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--tan);margin-bottom:12px;
+  }
+  .path-card h2{
+    font-family:'Fraunces',serif;font-weight:500;font-size:22px;color:var(--cream);margin:0 0 10px;
+  }
+  .path-card p{
+    font-size:14px;color:var(--cream-dim);margin:0 0 18px;
+  }
+  .path-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13.5px;font-weight:500;color:var(--ink);
+    background:var(--tan);padding:11px 20px;border-radius:3px;
+  }
+  .path-cta .arrow{transition:transform .18s ease;}
+  .path-card:hover .path-cta .arrow{transform:translateX(3px);}
+
+  .path-card.deep{background:#181611;}
+  .path-card.deep .path-cta{background:var(--cream);}
+
+  footer{
+    text-align:center;margin-top:56px;font-size:11px;letter-spacing:.14em;
+    text-transform:uppercase;color:#6b6656;
+  }
+</style>
+<script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">Better Rooms = Better Opportunities</div>
+    <h1>What do you <em>need</em> right now?</h1>
+    <p class="lede">Two doors. Both real. Pick the one that matches where you actually are today.</p>
+  </header>
+
+  <div class="paths">
+
+    <a class="path-card quick"
+       href="https://identity-work-the-comma-club.vercel.app/?utm_source=fork&utm_medium=link_in_bio&utm_campaign=quick_win"
+       onclick="trackPath('quick_win')">
+      <div class="path-tag">For right now</div>
+      <h2>I need a win today.</h2>
+      <p>You're not looking for another 6-month plan. You want something small enough to start now and real enough to actually move the needle — proof this works before you go all in.</p>
+      <span class="path-cta">Get the quick win <span class="arrow">→</span></span>
+    </a>
+
+    <a class="path-card deep"
+       href="https://r3-up-website.vercel.app/?utm_source=fork&utm_medium=link_in_bio&utm_campaign=go_deeper"
+       onclick="trackPath('go_deeper')">
+      <div class="path-tag">For the long game</div>
+      <h2>I'm ready to build something real.</h2>
+      <p>Quick wins aren't the problem — direction is. If you're done guessing and ready for the room where the actual income vehicle lives, this is your way in.</p>
+      <span class="path-cta">Show me the real path <span class="arrow">→</span></span>
+    </a>
+
+  </div>
+
+  <footer>R3UP — Repetition · Reciprocity · Results</footer>
+
+</div>
+
+<script>
+  function trackPath(name){
+    try{
+      if (window.va) { window.va('event', { name: name }); }
+    }catch(e){}
+  }
+</script>
+
+</body>
+</html>
